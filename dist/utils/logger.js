@@ -1,0 +1,16 @@
+import pino from "pino";
+import { env } from "../config/env.js";
+export const logger = pino({
+    name: env.botName,
+    level: env.nodeEnv === "development" ? "debug" : "info",
+    transport: env.nodeEnv === "development"
+        ? {
+            target: "pino-pretty",
+            options: {
+                colorize: true,
+                translateTime: "SYS:standard",
+                ignore: "pid,hostname",
+            },
+        }
+        : undefined,
+});

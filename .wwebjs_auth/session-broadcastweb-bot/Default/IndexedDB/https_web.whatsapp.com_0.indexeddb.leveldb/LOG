@@ -1,0 +1,11 @@
+2026/04/15-02:06:24.831 2a199 Reusing MANIFEST /Users/lautaro/Desktop/Diseño y Desarrollo Web/ChatBOTWPP/.wwebjs_auth/session-broadcastweb-bot/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/15-02:06:24.832 2a199 Recovering log #249
+2026/04/15-02:06:24.834 2a199 Reusing old log /Users/lautaro/Desktop/Diseño y Desarrollo Web/ChatBOTWPP/.wwebjs_auth/session-broadcastweb-bot/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000249.log 
+2026/04/15-02:06:26.329 2a199 Compacting 1@1 + 2@2 files
+2026/04/15-02:06:26.560 2a199 Generated table #252@1: 44877 keys, 2203028 bytes
+2026/04/15-02:06:26.682 2a199 Generated table #253@1: 14613 keys, 899894 bytes
+2026/04/15-02:06:26.682 2a199 Compacted 1@1 + 2@2 files => 3102922 bytes
+2026/04/15-02:06:26.689 2a199 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/15-02:06:26.690 2a199 Delete type=2 #247
+2026/04/15-02:06:26.690 2a199 Delete type=2 #246
+2026/04/15-02:06:26.690 2a199 Delete type=2 #250
